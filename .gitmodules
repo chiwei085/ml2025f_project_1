@@ -1,0 +1,3 @@
+[submodule "CardiacSegV2"]
+	path = CardiacSegV2
+	url = git@github.com:kairaun/CardiacSegV2.git
