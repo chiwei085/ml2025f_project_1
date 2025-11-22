@@ -4,7 +4,7 @@
 隊員：葉騏緯  
 Public Leaderboard：0.771264 / Rank 52  
 
-![leaderboard.png](/pictures/leaderboard.png)
+<img src="https://meee.com.tw/5wdtpqJ.png" alt="project1 leaderboard">
 
 ## 資料處理與程式環境
 
@@ -188,4 +188,5 @@ SwinUNETR 相較傳統 UNet 提供更好的全域建模能力，特別對 3D 心
 ## 使用的外部資源與參考文獻
 
 Hatamizadeh, A., Nath, V., Tang, Y., Yang, D., Roth, H. R., & Xu, D. (2022). *Swin UNETR: Swin Transformers for semantic segmentation of brain tumors in MRI images*. In *Proceedings of the International MICCAI Brainlesion Workshop* (pp. 272–284). Springer.  
+
 Cardoso, M. J., Li, W., Brown, R., Ma, N., Kerfoot, E., Wang, Y., … Glocker, B. (2022). *MONAI: An open-source framework for deep learning in healthcare*. arXiv preprint arXiv:2211.02701. 
